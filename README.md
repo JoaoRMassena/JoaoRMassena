@@ -26,3 +26,7 @@ Quotes, customer approval and repair tracking for small auto shops, in a single 
 
 - [imovelflow](https://github.com/JoaoRMassena/imovelflow): single-file rental manager with Google sign-in and Supabase
 - [Restaurant_Database](https://github.com/JoaoRMassena/Restaurant_Database): PostgreSQL schema for restaurant reviews
+
+## Contact · Contato
+
+[massena.ofc@gmail.com](mailto:massena.ofc@gmail.com)
