@@ -14,6 +14,14 @@ Quotes, customer approval and repair tracking for small auto shops, in a single 
 
 *Orçamento, aprovação do cliente e acompanhamento do conserto para oficinas, em um único link.*
 
+### [Formal employment in Brazil](https://github.com/JoaoVictorRochaMassena/projeto-big-data-caged)
+
+[![Dashboard showing the monthly balance of formal jobs by sex and race](https://raw.githubusercontent.com/JoaoVictorRochaMassena/projeto-big-data-caged/main/documentacao/capturas/saldo.png)](https://github.com/JoaoVictorRochaMassena/projeto-big-data-caged)
+
+Dashboard over 51.9 million official hiring and dismissal records, showing how jobs and starting pay differ by sex and race. R, DuckDB, Python, PostgreSQL and Streamlit. University team project at UCSal with Luísa Garrido Matos and Marco Antônio Duarte Oliveira.
+
+*Painel sobre 51,9 milhões de admissões e desligamentos oficiais, que mostra como o emprego e o salário de entrada variam por sexo e raça/cor. Projeto em equipe na UCSal, com Luísa Garrido Matos e Marco Antônio Duarte Oliveira.*
+
 ## Building now · Em construção
 
 | Project | What it is | Stack |
